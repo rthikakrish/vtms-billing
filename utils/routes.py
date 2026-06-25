@@ -1,0 +1,81 @@
+BASE_URL = "https://vetribilling.pythonanywhere.com"
+
+ADMIN_PAGES = [
+    {
+        "name": "dashboard",
+        "path": "dashboard",
+        "url": f"{BASE_URL}/dashboard",
+        "title": "Admin Dashboard",
+        "heading": "Dashboard",
+    },
+    {
+        "name": "branches",
+        "path": "branches/",
+        "url": f"{BASE_URL}/branches/",
+        "title": "Branch Management",
+        "heading": "Branch Management",
+    },
+    {
+        "name": "users",
+        "path": "users/",
+        "url": f"{BASE_URL}/users/",
+        "title": "User Management",
+        "heading": "User Management",
+    },
+    {
+        "name": "products",
+        "path": "products/",
+        "url": f"{BASE_URL}/products/",
+        "title": "Products",
+        "heading": "Product",
+    },
+    {
+        "name": "inventory",
+        "path": "admin-stock-transfers/",
+        "url": f"{BASE_URL}/admin-stock-transfers/",
+        "title": "Stock Transfers",
+        "heading": "Inventory Admin",
+    },
+    {
+        "name": "purchase",
+        "path": "purchase/",
+        "url": f"{BASE_URL}/purchase/",
+        "title": "Purchase Management",
+        "heading": "Purchase Management",
+    },
+    {
+        "name": "billing",
+        "path": "billing/",
+        "url": f"{BASE_URL}/billing/",
+        "title": "Billing",
+        "heading": "Billing",
+    },
+    {
+        "name": "invoices",
+        "path": "invoices/",
+        "url": f"{BASE_URL}/invoices/",
+        "title": "Invoices",
+        "heading": "Invoices",
+    },
+    {
+        "name": "customers",
+        "path": "customers/",
+        "url": f"{BASE_URL}/customers/",
+        "title": "Customer Management",
+        "heading": "Customer Management",
+    },
+    {
+        "name": "sales_report",
+        "path": "reports/sales/",
+        "url": f"{BASE_URL}/reports/sales/",
+        "title": "Sales Reports",
+        "heading": "Sales Reports",
+    },
+    {
+        "name": "settings",
+        "path": "settings/",
+        "url": f"{BASE_URL}/settings/",
+        "title": "Settings",
+        "heading": "Settings",
+    },
+]
